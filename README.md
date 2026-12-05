@@ -27,5 +27,5 @@ To strengthen my practical IT skills, understand infrastructure technologies, an
 
 ---
 
-**Author:** Malak Ali
+**Author:** Malak Ali 
 **Interests:** IT Support | System Administration | Networking
